@@ -20,8 +20,16 @@
 ```
 
 ```{pdf-embed} https://raw.githubusercontent.com/revanna7226/eBooks/main/TCS_Induction_Manual.pdf
-:height: 650px
+:height: 500px
 :title: My Google Drive PDF
 ```
 
-https://raw.githubusercontent.com/revanna7226/eBooks/main/TCS_Induction_Manual.pdf
+```{pdf-embed} https://raw.githubusercontent.com/revanna7226/eBooks/main/ZeroToHeroSpokenEnglishEBook.pdf
+:height: 500px
+:title: ZeroToHeroSpokenEnglishBook
+```
+
+```{pdf-embed} https://raw.githubusercontent.com/revanna7226/eBooks/main/SpringBootInterviewPrep.pdf
+:height: 500px
+:title: Spring Boot Interview Prep
+```
